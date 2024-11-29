@@ -4,7 +4,7 @@ As someone who has explored various anime publications over the years, I was cur
 
 ## Elevating Waifus to Art
 
-`https://www.youtube.com/embed/YgGWg_UKeFI?si=RMp8jGi-SXZYNcw`
+`[https://www.youtube.com/embed/YgGWg_UKeFI?si=RMp8jGi-SXZYNcw](https://www.youtube.com/embed/YgGWg_UKeFI?si=RMp8jGi-SXZYNcw)`
 
 ![Anime](https://ibb.co/89HgBVL)
 
