@@ -4,9 +4,10 @@ As someone who has explored various anime publications over the years, I was cur
 
 ## Elevating Waifus to Art
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/YgGWg_UKeFI?si=RMp8jGi-SXZYNcw_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+![Youtube Video](<iframe width="560" height="315" src="https://www.youtube.com/embed/YgGWg_UKeFI?si=RMp8jGi-SXZYNcw_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>)
 
 ![Anime](https://ibb.co/89HgBVL)
+
 From the moment you open Waifu Monthly, you’ll notice its refined presentation. Unlike many publications that focus solely on surface appeal, this magazine takes a sophisticated approach, treating each waifu as a work of art. Every page is carefully designed, blending stunning visuals with compelling narratives that connect you to each character’s unique personality and story.
  
 The free edition is crafted with inclusivity in mind, safe for all audiences and perfect for introducing new fans to waifu culture. It showcases each character with a graceful balance of beauty and personality, making it approachable for anime fans of all levels.
@@ -22,7 +23,9 @@ Subscribers to the Premium edition gain access to extended photo sets, artist co
 Whether you’re new to waifu culture or a long-time enthusiast, Waifu Monthly offers pricing options to suit every fan:
 
 ●     Quarterly Subscription: $29.99 for three months of Premium access.
+
 ●     Annual Subscription: $69.99 for a full year, offering a 30% discount from the monthly rate.
+
 ●     Black Friday/Cyber Monday Special: For a limited time, the annual subscription is only $59.99 - a 50% discount from the regular price of $119.88!
 
 Subscribers also gain access to the VIP Lounge, a community space for fans to vote on future features, discuss waifu art, and engage with exclusive insights from the artists.
